@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f08024;
+    padding: 20px;
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+.controls input, .controls button {
+    padding: 8px;
+    margin: 5px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery-img {
+    width: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-img.selected {
+    box-shadow: 0 0 0 4px red;
+}
